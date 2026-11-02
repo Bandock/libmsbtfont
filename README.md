@@ -4,7 +4,7 @@ with any text encoding standard.  Plus, it can be used on both little-endian and
 
 ## Requirements for Building
 
-- [CMake](https://www.cmake.org/download/) (at least 3.10)
+- [CMake](https://www.cmake.org/download/) (at least 3.28)
 
 ## How to use
 
