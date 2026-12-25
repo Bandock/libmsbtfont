@@ -38,6 +38,8 @@ write_basic_package_version_file(
 	${CMAKE_CURRENT_BINARY_DIR}/msbtfont-config-version.cmake
 	VERSION 0.2.2
 	COMPATIBILITY SameMajorVersion)
+export(EXPORT msbtfont NAMESPACE msbtfont:: FILE "${CMAKE_CURRENT_BINARY_DIR}/msbtfont-config.cmake")
+configure_file("${CMAKE_CURRENT_SOURCE_DIR}/msbtfont-config.cmake.in" "${CMAKE_CURRENT_BINARY_DIR}/msbtfont-config.cmake" @ONLY)
 install(FILES include/msbtfont.h DESTINATION "${CMAKE_INSTALL_INCLUDEDIR}/msbtfont")
 install(FILES "${CMAKE_CURRENT_BINARY_DIR}/msbtfont-config.cmake" "${CMAKE_CURRENT_BINARY_DIR}/msbtfont-config-version.cmake"
 	DESTINATION "${CMAKE_INSTALL_PREFIX}/cmake")
